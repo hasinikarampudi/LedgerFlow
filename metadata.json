@@ -1,0 +1,8 @@
+{
+  "name": "LedgerFlow – Business Expense Tracker",
+  "description": "Professional business expense tracking dashboard with real-time analytics, category management, reporting, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
